@@ -1,0 +1,12 @@
+# Node
+node_modules/
+npm-debug.log
+
+# Variables de entorno
+.env
+
+# Logs
+*.log
+
+# Docker volumes
+pgdata/
